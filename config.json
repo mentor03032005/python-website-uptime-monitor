@@ -1,0 +1,15 @@
+{
+    "disk_path": "C:/",
+    "min_free_percent": 15,
+    "folder_path": "C:/Users",
+    "max_folder_size_mb": 500,
+    "large_file_threshold_mb": 100,
+    "sites": [
+        "https://google.com",
+        "https://youtube.com",
+        "https://github.com",
+        "https://stackoverflow.com",
+        "https://example.com",
+        "https://this-website-does-not-exist-12345.com"
+    ]
+}
